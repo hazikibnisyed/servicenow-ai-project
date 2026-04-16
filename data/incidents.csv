@@ -1,0 +1,7 @@
+incident_id,category,priority,description,resolution_time,assigned_group
+1,network,high,"Server down in US region",4,L2
+2,software,medium,"Application crash on login",6,L1
+3,hardware,low,"Keyboard not working",24,L1
+4,network,high,"VPN not connecting",3,L2
+5,software,medium,"Error in dashboard loading",8,L1
+6,hardware,low,"Mouse issue",30,L1
